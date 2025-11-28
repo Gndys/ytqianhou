@@ -1,0 +1,6 @@
+# 请确保你的 backend/.env 文件包含以下内容:
+
+YOUTUBE_API_KEY=AIzaSyASB7ulvDF_9BqfqNESgtTeMMdgdI5aDP0
+GEMINI_API_KEY=sk-k0JWyfzxoJZ2EzhRXntmHV2jpPYjgpUwN5sPLKHrp0VzTbch
+GEMINI_API_BASE_URL=https://api.apimart.ai/v1
+DATABASE_URL=sqlite+aiosqlite:///./youtube_summary.db
